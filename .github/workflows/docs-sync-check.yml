@@ -61,7 +61,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # Auto-sync merges and publishes on its own; if it cannot (new or
-          # removed guide, failed build) it files the "Docs sync needed" issue.
+          # Auto-sync merges and publishes on its own; if it cannot (e.g. a
+          # failed build) it files the "Docs sync needed" issue.
           gh workflow run docs-auto-sync.yml --repo "$GITHUB_REPOSITORY" --ref main
           echo "Drift found; dispatched Docs auto-sync." >> "$GITHUB_STEP_SUMMARY"

@@ -99,10 +99,11 @@ Actions tab. Each run:
    commit and dispatches the Pages deploy;
 4. closes any open **Docs sync needed** issue.
 
-Newly added or removed upstream guides stop the run before any site file
-changes, because each one needs a manifest entry (publish or exclude). A
-stopped or failed run opens or comments on a single **Docs sync needed**
-issue with the run link. That is the only case that needs a human.
+Newly added non-excluded guides and removed upstream guides are synced
+automatically (new guides receive a default entry under `Guide` in the
+sidebar, and excluded internal files remain listed in `scripts/check-sync.sh`).
+Only a failed sync or site build stops the run and opens or comments on a
+single **Docs sync needed** issue with the run link.
 
 The release surfaces gate in Print Handy's `docker-publish` workflow fails
 while this site has drift at the release ref; auto-sync clears it on its

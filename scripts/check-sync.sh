@@ -103,13 +103,11 @@ if [ "$drift" -eq 0 ]; then
 fi
 
 echo ""
-echo "Wiki check — required before this drift can be closed out:"
+echo "Wiki check (informational):"
 echo "The GitHub wiki for catduckgnaf/print-handy (Home, _Sidebar,"
 echo "Discord-Bot-Setup and any pages linked from them) is a separate"
-echo "surface from this site. For each drifted page below, check the wiki"
-echo "and record exactly one decision per page:"
+echo "surface from this site. Check whether the wiki needs a matching update for:"
 for page in $drift_pages; do
-  echo "  - $page: wiki-updated / wiki-not-needed  (record which, in the 'Docs sync needed' issue)"
+  echo "  - $page"
 done
-echo "A sync is not complete until every drifted page has a wiki decision recorded."
 exit 1

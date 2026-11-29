@@ -4,8 +4,9 @@ name: Docs auto-sync
 # work"): regenerate the site copies from catduckgnaf/print-handy/docs
 # with scripts/sync-docs.py, verify it (drift check + site build), then open
 # a PR, merge it and dispatch the Pages deploy in the same run. No human
-# approval is needed. A new or removed guide, or a failed build, stops the
-# run and files a "Docs sync needed" issue instead.
+# approval is needed. New non-excluded guides and removed guides are synced
+# automatically; only a sync or build failure stops the run and files a
+# "Docs sync needed" issue.
 #
 # Triggers:
 # - workflow_dispatch: run by hand with an explicit ref (this is the
@@ -155,7 +156,8 @@ jobs:
           git push origin HEAD:"$branch"
           sync_sha="$(git rev-parse HEAD)"
           changed_paths="$(git diff --name-only origin/main...HEAD)"
-          mapped_guides="$(printf '%s\n' "$changed_paths" | python3 scripts/map_sync_guides.py scripts/sync-manifest.tsv || true)"
+          git show origin/main:scripts/sync-manifest.tsv > "$RUNNER_TEMP/prev-manifest.tsv"
+          mapped_guides="$(printf '%s\n' "$changed_paths" | python3 scripts/map_sync_guides.py scripts/sync-manifest.tsv "$RUNNER_TEMP/prev-manifest.tsv" || true)"
           {
             python3 scripts/has-sync-pr.py --marker "$ref"
             echo "Automated docs sync from [catduckgnaf/print-handy@$ref](https://github.com/catduckgnaf/print-handy/tree/$ref), the source of truth, produced by \`scripts/sync-docs.py\` (workflow: Docs auto-sync)."
@@ -166,8 +168,8 @@ jobs:
             echo ""
             echo "Verified in the same run before merging: \`scripts/check-sync.sh\` reports no drift and \`npm run docs:build\` passes. This PR merges itself and publishes the site."
           } > pr-body.md
-          gh pr create --repo "$GITHUB_REPOSITORY" --head "$branch" \
-            --title "Docs sync: print-handy@$ref" --body-file pr-body.md
+          pr_url="$(gh pr create --repo "$GITHUB_REPOSITORY" --head "$branch" \
+            --title "Docs sync: print-handy@$ref" --body-file pr-body.md | tail -n 1)"
           # Already verified above (drift check + site build) on this exact commit.
           gh pr merge "$branch" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$sync_sha"
           # GITHUB_TOKEN merges do not fire push workflows; dispatch the deploy explicitly.
@@ -175,7 +177,6 @@ jobs:
           echo "Merged and dispatched Pages deploy." >> "$GITHUB_STEP_SUMMARY"
           # Wiki check: informational only, never blocks publishing.
           if [ -n "$mapped_guides" ]; then
-            pr_url="$(gh pr view "$branch" --repo "$GITHUB_REPOSITORY" --json url --jq .url)"
             {
               echo "Docs were published from print-handy@$ref ($pr_url). Check whether the [wiki](https://github.com/catduckgnaf/print-handy/wiki) needs a matching update for:"
               echo ""
@@ -195,7 +196,7 @@ jobs:
         run: |
           set -euo pipefail
           # main now matches upstream, so any other open bot sync PR is obsolete.
-          for n in $(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,headRefName,author --jq '.[] | select((.headRefName | startswith("docs-sync/")) and .author.login == "app/github-actions") | .number'); do
+          for n in $(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,headRefName,author --jq '.[] | select((.headRefName | startswith("docs-sync/")) and (.author.login == "app/github-actions" or .author.login == "github-actions[bot]")) | .number'); do
             gh pr close "$n" --repo "$GITHUB_REPOSITORY" --delete-branch --comment "Superseded: Docs auto-sync run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID brought main up to date with print-handy@main."
           done
           for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Docs sync needed"' --json number,title --jq '.[] | select(.title == "Docs sync needed") | .number'); do
@@ -206,7 +207,7 @@ jobs:
         if: failure()
         run: |
           set -euo pipefail
-          body="Docs auto-sync could not publish automatically: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID (usually a new or removed guide that needs a manifest entry, or a build failure)."
+          body="Docs auto-sync could not publish automatically: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID (for example, a build or verification failure)."
           existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Docs sync needed"' --json number,title --jq '.[] | select(.title == "Docs sync needed") | .number' | head -n 1)"
           if [ -n "$existing" ]; then
             gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
