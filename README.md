@@ -64,8 +64,8 @@ The site copies have rewritten file names and links, so the check hashes
 the *upstream* files rather than diffing the copies.
 
 - Locally: `scripts/check-sync.sh` — clones upstream `main` (or uses
-  `PRINT_HANDY_DIR=/path/to/print-handy` if set), prints every
-  CHANGED / ADDED / REMOVED page, then prints the wiki-check prompt.
+  `PRINT_HANDY_DIR=/path/to/print-handy` if set) and prints every
+  CHANGED / ADDED / REMOVED page.
   Exit 0 means no drift; exit 1 means drift.
 - In CI: the **Docs sync check** workflow
   (`.github/workflows/docs-sync-check.yml`) runs the same script daily
@@ -108,16 +108,6 @@ single **Docs sync needed** issue with the run link.
 The release surfaces gate in Print Handy's `docker-publish` workflow fails
 while this site has drift at the release ref; auto-sync clears it on its
 own.
-
-### The wiki check
-
-The [Print Handy wiki](https://github.com/catduckgnaf/print-handy/wiki)
-(Home, `_Sidebar`, Discord-Bot-Setup and any pages linked from them) is a
-separate surface that points readers at these guides. After each
-published sync, auto-sync lists the changed guides on one open
-**Wiki check after docs sync** issue (label `wiki-check`). Tick the guides
-off, update the wiki where needed and close the issue. The wiki check never
-blocks publishing.
 
 The site is built with [VitePress](https://vitepress.dev/), modelled on the [openevse documentation site](https://firstof9.github.io/openevse/).
 

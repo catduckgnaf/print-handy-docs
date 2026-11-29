@@ -7,7 +7,6 @@ import tempfile
 import unittest
 
 SYNC_SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'sync-docs.py'
-MAP_SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'map_sync_guides.py'
 
 
 class StructuralChangeTest(unittest.TestCase):
@@ -82,21 +81,6 @@ class StructuralChangeTest(unittest.TestCase):
 
     def test_glob_excluded_guide_is_ignored(self):
         self.run_case(excluded=True)
-
-    def test_map_sync_guides_handles_index_and_removed_guides(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            curr = root / 'curr.tsv'
-            prev = root / 'prev.tsv'
-            curr.write_text('NEW.md\tnew.md\thash1\n')
-            prev.write_text('OLD.md\told.md\thash0\n')
-            result = subprocess.run(
-                [sys.executable, str(MAP_SCRIPT), str(curr), str(prev)],
-                input='docs/index.md\ndocs/new.md\ndocs/old.md\n',
-                capture_output=True, text=True,
-            )
-            self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertEqual(result.stdout.strip().splitlines(), ['NEW.md', 'OLD.md'])
 
 
 if __name__ == '__main__':

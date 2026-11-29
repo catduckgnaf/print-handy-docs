@@ -15,9 +15,8 @@
 #   scripts/check-sync.sh
 #   PRINT_HANDY_DIR=/path/to/print-handy-checkout scripts/check-sync.sh
 #
-# Output: one line per drifted page (CHANGED/ADDED/REMOVED), a
-# "NO DRIFT" line when everything matches, and — for every drifted page —
-# the wiki-check prompt described in README.md.
+# Output: one line per drifted page (CHANGED/ADDED/REMOVED) or a
+# "NO DRIFT" line when everything matches.
 # Exit code: 0 = no drift, 1 = drift found, 2 = setup error.
 set -u
 
@@ -102,12 +101,4 @@ if [ "$drift" -eq 0 ]; then
   exit 0
 fi
 
-echo ""
-echo "Wiki check (informational):"
-echo "The GitHub wiki for catduckgnaf/print-handy (Home, _Sidebar,"
-echo "Discord-Bot-Setup and any pages linked from them) is a separate"
-echo "surface from this site. Check whether the wiki needs a matching update for:"
-for page in $drift_pages; do
-  echo "  - $page"
-done
 exit 1
