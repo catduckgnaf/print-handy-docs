@@ -28,6 +28,7 @@ Pick your problem. Print Handy runs on your hardware with no cloud of its own (y
 - [Edit a prepared model](./editing.md): confirmed edit operations and limits. OrcaSlicer warning behavior is covered in [Slicer warnings](./slicer-warnings.md).
 - [Printer profiles](./printer-profiles.md): supported delivery methods and verification limits.
 - [Cross-slicer 3MF](./cross-slicer-3mf.md): importing Orca, Bambu, Prusa and Cura projects, what settings translation honestly carries, editable export, conversion reports and per-plate statistics.
+- [Roast packs](./roast-packs.md): offline reviewed joke imports, title matching and tone selection.
 - [Status voice](./status-voice.md): the local, no-AI sarcastic quips on intake progress, the copy-count Easter eggs, and how roasts rotate.
 - [Printer accessories](./accessories.md): hardware fitted to one printer that did not ship with its model, including the Bondtech INDX tool changer for Klipper printers.
 - [More than one printer](./docker.md#more-than-one-printer): one instance serves a whole printer roster, declare every printer in one config file; the full roster reference is the [Printers list](./settings.md#printers-list). Running [separate instances](./multi-instance.md) stays available when you want hard process isolation.
@@ -54,7 +55,7 @@ Start with [Find your printer](./printer-profiles.md#find-your-printer) to find 
 
 - [Docker details](./docker.md): image pinning, storage, optional camera features, timelapses, upgrades and rollback.
 - [Web UI details](./webui.md): access, settings behavior, optional controls and limitations.
-- [Multi-instance setup](./multi-instance.md) · [Listeners](./listeners.md) · [Component provenance](./components.md)
+- [Multi-instance setup](./multi-instance.md) · [Listeners](./listeners.md) · [Component provenance](./components.md) · [Local vision detector evaluation](./vision-detector-evaluation.md)
 - [Cloudflare examples](./cloudflare.md): optional hosted endpoints and network use. Examples are not proof of a live deployment.
 - [Flash Studio](./flash-studio.md): optional user-installed slicer.
 - [Geometry layout](./geometry-layout.md) · [CAD split plans](./cad-split-plans.md)
