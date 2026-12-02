@@ -55,6 +55,7 @@ export default defineConfig({
           { text: 'Print Handy 2.3.7 (Draft / Unreleased)', link: '/release-2.3.7' },
           { text: 'Roast Engine 2.0', link: '/roast-packs' },
           { text: 'Local Vision Failure Detector Evaluation', link: '/vision-detector-evaluation' },
+          { text: 'Print Handy 2.3.8 (Draft / Unreleased)', link: '/release-2.3.8' },
         ],
       },
       {
