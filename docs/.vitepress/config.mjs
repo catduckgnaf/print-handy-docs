@@ -34,42 +34,33 @@ export default defineConfig({
     ],
     sidebar: [
       {
-        text: 'Guide',
-        items: [
-          { text: 'Introduction', link: '/guide' },
-          { text: 'Project Reference', link: '/project-reference' },
-          { text: 'Multi-part print projects', link: '/projects' },
-          { text: 'Listener Domains', link: '/listeners' },
-          { text: 'Writing release notes', link: '/release-notes-guide' },
-          { text: 'Printer accessories', link: '/accessories' },
-          { text: 'Print Handy status voice', link: '/status-voice' },
-          { text: 'The firmware feed', link: '/firmware-feed' },
-          { text: 'Forge-X printers', link: '/forgex' },
-          { text: 'OpenCreator printers', link: '/opencreator' },
-          { text: 'Working with an outside Spoolman', link: '/outside-spoolman' },
-          { text: 'Print cost calculator', link: '/cost' },
-          { text: 'Cross-slicer 3MF', link: '/cross-slicer-3mf' },
-          { text: 'Reforge printers', link: '/reforge' },
-          { text: 'Print Handy 2.3.6 (Draft / Unreleased)', link: '/release-2.3.6' },
-          { text: 'Upstream Issue Watch.Md', link: '/upstream-issue-watch' },
-          { text: 'Print Handy 2.3.7 (Draft / Unreleased)', link: '/release-2.3.7' },
-          { text: 'Roast Engine 2.0', link: '/roast-packs' },
-          { text: 'Local Vision Failure Detector Evaluation', link: '/vision-detector-evaluation' },
-          { text: 'Print Handy 2.3.8 (Draft / Unreleased)', link: '/release-2.3.8' },
-        ],
-      },
-      {
         text: 'Get started',
         items: [
+          { text: 'Introduction', link: '/guide' },
           { text: 'Docker', link: '/docker' },
           { text: 'Unraid Community Apps', link: '/docker#unraid-dockerman' },
           { text: 'Home Assistant OS app', link: '/home-assistant-os' },
           { text: 'Native installation (standalone bot)', link: '/install' },
-          { text: 'More Than One Printer', link: '/multi-instance' },
+          { text: 'More than one printer', link: '/multi-instance' },
+        ],
+      },
+      {
+        text: 'Everyday use',
+        collapsed: true,
+        items: [
+          { text: 'Project reference', link: '/project-reference' },
+          { text: 'Multi-part print projects', link: '/projects' },
+          { text: 'Printer accessories', link: '/accessories' },
+          { text: 'Status voice', link: '/status-voice' },
+          { text: 'Working with an outside Spoolman', link: '/outside-spoolman' },
+          { text: 'Print cost calculator', link: '/cost' },
+          { text: 'Cross-slicer 3MF', link: '/cross-slicer-3mf' },
+          { text: 'Roast Engine', link: '/roast-packs' },
         ],
       },
       {
         text: 'Bots',
+        collapsed: true,
         items: [
           { text: 'Discord Bot Setup', link: '/discord-bot-setup' },
           { text: 'Telegram Bot Setup', link: '/telegram-bot-setup' },
@@ -79,6 +70,7 @@ export default defineConfig({
       },
       {
         text: 'Configuration',
+        collapsed: true,
         items: [
           { text: 'YAML Configuration', link: '/configuration-yaml' },
           { text: 'Settings Reference', link: '/settings' },
@@ -88,8 +80,9 @@ export default defineConfig({
       },
       {
         text: 'Printers',
+        collapsed: true,
         items: [
-          { text: 'Printer Profiles', link: '/printer-profiles' },
+          { text: 'Printer profiles', link: '/printer-profiles' },
           { text: 'Printer support', link: '/printer-support' },
           { text: 'AD5X best practices', link: '/device-ad5x' },
           { text: 'ZMod', link: '/zmod' },
@@ -103,13 +96,17 @@ export default defineConfig({
           { text: 'Sovol', link: '/sovol' },
           { text: 'Snapmaker (U1)', link: '/snapmaker' },
           { text: 'OctoPrint / Marlin', link: '/octoprint-marlin' },
+          { text: 'Forge-X', link: '/forgex' },
+          { text: 'OpenCreator', link: '/opencreator' },
+          { text: 'Reforge', link: '/reforge' },
           { text: 'Flash Studio', link: '/flash-studio' },
           { text: 'Printer calibration', link: '/calibration' },
           { text: 'Firmware updates', link: '/firmware-update' },
         ],
       },
       {
-        text: 'Working With Models',
+        text: 'Working with models',
+        collapsed: true,
         items: [
           { text: 'Intake Limits', link: '/intake-limits' },
           { text: 'Geometry Layout', link: '/geometry-layout' },
@@ -123,9 +120,21 @@ export default defineConfig({
       },
       {
         text: 'Troubleshooting',
+        collapsed: true,
         items: [
           { text: 'Troubleshooting', link: '/troubleshooting' },
           { text: 'Diagnostics', link: '/diagnostics' },
+        ],
+      },
+      {
+        text: 'Developer reference',
+        collapsed: true,
+        items: [
+          { text: 'Listener domains', link: '/listeners' },
+          { text: 'Firmware feed', link: '/firmware-feed' },
+          { text: 'Writing release notes', link: '/release-notes-guide' },
+          { text: 'Upstream issue watch', link: '/upstream-issue-watch' },
+          { text: 'Vision detector evaluation', link: '/vision-detector-evaluation' },
         ],
       },
     ],
