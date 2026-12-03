@@ -25,8 +25,9 @@ It also handles the two structural cases automatically:
 
 - ADDED: an upstream guide that is neither in the manifest nor matched by
   the exclude list in scripts/check-sync.sh is published: site copy created,
-  manifest row appended, and a sidebar entry added to the "Guide" section
-  of docs/.vitepress/config.mjs titled from the guide's first heading.
+  manifest row appended. Navigation is curated separately in
+  docs/.vitepress/config.mjs; new pages remain available by URL and search
+  without automatically appearing in the sidebar.
 - REMOVED: a manifest guide whose upstream file is gone loses its site
   copy, its manifest row and its sidebar entry, and links to it in the
   hand-maintained home page (docs/index.md) are reduced to plain text.
@@ -98,18 +99,6 @@ def load_manifest():
         else:
             rows.append(line.split("\t"))
     return header, rows
-
-
-def sidebar_title(upstream_path, site_name):
-    for line in upstream_path.read_text().splitlines():
-        if line.startswith("# "):
-            title = line[2:].strip()
-            title = re.sub(r"\s*\((?:#\d+|issue[^)]*)\)\s*$", "", title)
-            title = title.split(":")[0].split(" — ")[0].strip()
-            if title:
-                return title
-            break
-    return site_name.replace("-", " ").title()
 
 
 def rewrite_links(text, upstream_to_site):
@@ -200,25 +189,6 @@ def escape_placeholders(text):
     return "".join(out)
 
 
-def add_sidebar_entry(site_name, title):
-    lines = CONFIG.read_text().splitlines(keepends=True)
-    link = f"'/{site_name[:-3]}'"
-    if any(link in line for line in lines):
-        return
-    group = next(
-        i for i, line in enumerate(lines) if "text: 'Guide'," in line)
-    close = next(
-        i for i in range(group, len(lines)) if lines[i].strip() == "],")
-    indent = re.match(r"\s*", lines[close - 1]).group(0)
-    # The title is free text from the guide's first heading, interpolated
-    # into a single-quoted JS string: escape backslashes first, then
-    # apostrophes, so a heading like "Cloudflare's free tier" cannot
-    # break the generated config (that is what failed the 2.2.0 build).
-    js_title = title.replace("\\", "\\\\").replace("'", "\\'")
-    lines.insert(close, f"{indent}{{ text: '{js_title}', link: {link} }},\n")
-    CONFIG.write_text("".join(lines))
-
-
 def remove_sidebar_entry(site_name):
     link = f"'/{site_name[:-3]}'"
     lines = CONFIG.read_text().splitlines(keepends=True)
@@ -296,7 +266,6 @@ def main():
         content = escape_placeholders(rewrite_links(
             upstream_file.read_text(), upstream_to_site))
         (DOCS_DIR / site_name).write_text(content)
-        add_sidebar_entry(site_name, sidebar_title(upstream_file, site_name))
         new_rows.append([base, site_name, sha256_of(upstream_file)])
         events.append(f"ADDED: {base} (site: docs/{site_name})")
 

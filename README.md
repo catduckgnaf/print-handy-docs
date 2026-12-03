@@ -100,8 +100,11 @@ Actions tab. Each run:
 4. closes any open **Docs sync needed** issue.
 
 Newly added non-excluded guides and removed upstream guides are synced
-automatically (new guides receive a default entry under `Guide` in the
-sidebar, and excluded internal files remain listed in `scripts/check-sync.sh`).
+automatically. New pages are searchable and retain their direct URLs, but
+are not added to the sidebar automatically. Curate `docs/.vitepress/config.mjs`
+to add user-facing pages to the right section; keep drafts and internal
+reference out of the onboarding section. Exclusions are in
+`scripts/check-sync.sh`.
 Only a failed sync or site build stops the run and opens or comments on a
 single **Docs sync needed** issue with the run link.
 

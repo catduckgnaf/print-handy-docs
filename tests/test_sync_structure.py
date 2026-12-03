@@ -57,7 +57,7 @@ class StructuralChangeTest(unittest.TestCase):
                 self.assertIn('ADDED: NEW.md (site: docs/new.md)', result.stdout)
                 self.assertTrue((docs / 'new.md').is_file())
                 self.assertIn('NEW.md\tnew.md\t', manifest_text)
-                self.assertIn("{ text: 'New Guide', link: '/new' },", config_text)
+                self.assertNotIn("'/new'", config_text)
                 if not removed:
                     self.assertIn('./new.md', (docs / 'guide.md').read_text())
             if removed:
@@ -78,6 +78,16 @@ class StructuralChangeTest(unittest.TestCase):
 
     def test_added_and_removed_guides_are_synced(self):
         self.run_case(added=True, removed=True)
+
+    def test_navigation_prioritizes_getting_started(self):
+        config = (SYNC_SCRIPT.parents[1] / 'docs' / '.vitepress' / 'config.mjs').read_text()
+        sidebar = config.split('    sidebar: [', 1)[1].split('    socialLinks:', 1)[0]
+        first_group = sidebar.split('      },', 1)[0]
+        self.assertIn("text: 'Get started'", first_group)
+        self.assertIn("link: '/guide'", first_group)
+        self.assertIn("link: '/docker'", first_group)
+        self.assertNotRegex(sidebar, r"link: '/release-\d")
+        self.assertNotIn('Upstream Issue Watch.Md', sidebar)
 
     def test_glob_excluded_guide_is_ignored(self):
         self.run_case(excluded=True)
