@@ -68,6 +68,7 @@ Start with [Find your printer](./printer-profiles.md#find-your-printer) to find 
 - [3MF remap inventory](https://github.com/catduckgnaf/print-handy/blob/main/docs/history/3MF-REMAP-INVENTORY.md): which 3MF references a conversion remaps, and where each one lives.
 - [Documentation audit, 15 November 2026](https://github.com/catduckgnaf/print-handy/blob/main/docs/history/DOCUMENTATION-AUDIT-2026-11-15.md): the README and printer-guide accuracy pass behind 2.3.4.
 - [3MF conversion evidence matrix](https://github.com/catduckgnaf/print-handy/blob/main/docs/history/3MF-CONVERSION-EVIDENCE.md): the criterion-by-criterion evidence for the foreign 3MF conversion work.
+- [Camera frame contribution design](https://github.com/catduckgnaf/print-handy/blob/main/docs/history/CAMERA-FRAME-CONTRIBUTION-DESIGN.md): how Print Handy shares camera frames with PrintGuard (curated handoffs only, no inbox), the consent policy, and the first AD5X replay handoff.
 - [Geometry soundness audit](https://github.com/catduckgnaf/print-handy/blob/main/docs/history/GEOMETRY_AUDIT.md): what the sizing, rotation, mirroring, bed fit and support checks cover, and their known limits.
 - [Klipper 0.14 contract audit](https://github.com/catduckgnaf/print-handy/blob/main/docs/KLIPPER-014-AUDIT.md): upstream compatibility evidence, coordinate status, host/MCU detection scope and fork limitations.
 

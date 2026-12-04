@@ -2,7 +2,7 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	176c72eebb9b01303239268838916d03f75a170571910a476f08dede1e72ddc2
+README.md	guide.md	3518f1de9248bbc92bed1df0365350c246a5ee041a572fa2dd0006899fd35698
 STANDALONE.md	standalone.md	fd4c3c4c5a56bac03ee6706604420185493ade90b22c3b0b37d1467f2cbb3e45
 DOCKER.md	docker.md	03d7592676aac65a9add8a88b95af1eb149c8ef397935204ead90d73b2700fc6
 INSTALL.md	install.md	344f402d4f75d25f5d736e9b7f022785e0b56f42731d4a476c91753670bee45b
