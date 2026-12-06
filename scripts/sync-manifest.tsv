@@ -2,7 +2,7 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	3518f1de9248bbc92bed1df0365350c246a5ee041a572fa2dd0006899fd35698
+README.md	guide.md	1372ab0df09af183875148a5dc7dba4947917ff9bfb7da1c095270e249388016
 STANDALONE.md	standalone.md	fd4c3c4c5a56bac03ee6706604420185493ade90b22c3b0b37d1467f2cbb3e45
 DOCKER.md	docker.md	03d7592676aac65a9add8a88b95af1eb149c8ef397935204ead90d73b2700fc6
 INSTALL.md	install.md	344f402d4f75d25f5d736e9b7f022785e0b56f42731d4a476c91753670bee45b
@@ -13,7 +13,7 @@ MATRIX-BOT-SETUP.md	matrix-bot-setup.md	3e54d8239a7575771558b0273b8a147775ff4e0d
 GUIDED-SETUP-DEBUGGING.md	guided-setup-debugging.md	f93e46f91e98280c9879d072dad95708496ab1131497dc316c0f74c421654aa2
 CONFIGURATION-YAML.md	configuration-yaml.md	c793314dcc55447518aa18800930c691ec8f483da321178a2b1347b330c79db8
 SETTINGS.md	settings.md	dba71905ea3b305ebae2d8587a97087d2f80a0d2cb20459109ec58f4dd013618
-WEBUI.md	webui.md	7b8ab3a39e7f564f2ff5275ef865f84f85aa332d5a58eecf0bff9fd9e0900925
+WEBUI.md	webui.md	ca10cee04c0f427225207d1656975ebb6336e09146794cbf716740b1fd47ff1e
 PROJECT-REFERENCE.md	project-reference.md	664668949d91a5bc0766d3c7ff3d7cb071c0baae3c8c0b627cbee79be6b01fa8
 LISTENERS.md	listeners.md	915db7388f6468b0d1e2c9c3d65829a1d1d063c755779fb165d68ad66f9179c1
 PRINTER-PROFILES.md	printer-profiles.md	b099ef0985f08992f86a7927a4a428cdb15ddd707fd11096ed701f5e53e94e5a
@@ -65,3 +65,4 @@ RELEASE-2.3.7.md	release-2.3.7.md	e2fca8107c3a20dcf57789f7697e31207aa565478a8473
 ROAST-PACKS.md	roast-packs.md	bf551da7d3e5f976e61e308d279008cfa4123c541d34bd7ce2c4fd15b2944bf9
 VISION-DETECTOR-EVALUATION.md	vision-detector-evaluation.md	3edb6e3b70588d0e612c779e1ecc92020b89cddc32244fb848ef92a3529f8372
 RELEASE-2.3.8.md	release-2.3.8.md	14a0c42ac589eb9f917ea1ad7e6f4f7bdb84f2f544c541a0a03cbd83bd5e7058
+WEBUI-API-AUDIT.md	webui-api-audit.md	143eefd37e5a56b289377c50d25cac4409ee12ff9e593188914c2e334f093e7e
