@@ -1,6 +1,6 @@
 # Web UI
 
-[Documentation home](./guide.md) · [Settings reference](./settings.md) · [YAML configuration](./configuration-yaml.md) · [Docker](./docker.md) · [Guided setup and debugging](./guided-setup-debugging.md)
+[Documentation home](./guide.md) · [Web UI API audit](./webui-api-audit.md) · [Settings reference](./settings.md) · [YAML configuration](./configuration-yaml.md) · [Docker](./docker.md) · [Guided setup and debugging](./guided-setup-debugging.md)
 
 The Web UI is for more than watching a status indicator change color. It gives you a browser route through much of the Print Handy workflow, without needing to keep Discord open just to change a setting.
 

@@ -55,6 +55,7 @@ Start with [Find your printer](./printer-profiles.md#find-your-printer) to find 
 
 - [Docker details](./docker.md): image pinning, storage, optional camera features, timelapses, upgrades and rollback.
 - [Web UI details](./webui.md): access, settings behavior, optional controls and limitations.
+- [Web UI API route audit](./webui-api-audit.md): baseline `/api/*` and state-polling inventory, auth policies, payloads and callers.
 - [Multi-instance setup](./multi-instance.md) · [Listeners](./listeners.md) · [Component provenance](./components.md) · [Local vision detector evaluation](./vision-detector-evaluation.md)
 - [Cloudflare examples](./cloudflare.md): optional hosted endpoints and network use. Examples are not proof of a live deployment.
 - [Flash Studio](./flash-studio.md): optional user-installed slicer.
