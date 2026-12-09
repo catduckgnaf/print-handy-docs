@@ -2,9 +2,9 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	1372ab0df09af183875148a5dc7dba4947917ff9bfb7da1c095270e249388016
+README.md	guide.md	8f25c2ed3489570f7ea46118b33018c2dc042da18b6db8fa83285d045417e2fb
 STANDALONE.md	standalone.md	fd4c3c4c5a56bac03ee6706604420185493ade90b22c3b0b37d1467f2cbb3e45
-DOCKER.md	docker.md	03d7592676aac65a9add8a88b95af1eb149c8ef397935204ead90d73b2700fc6
+DOCKER.md	docker.md	ec6f7787de106b0e5bc3c4808b441e114ac797a74520c32d5ecb6728aad9a336
 INSTALL.md	install.md	344f402d4f75d25f5d736e9b7f022785e0b56f42731d4a476c91753670bee45b
 MULTI-INSTANCE.md	multi-instance.md	4d4d69b8dd214ec17c5e4f9a1aeda6abf8ba750e31abb9874b3d31454e37b43e
 DISCORD-BOT-SETUP.md	discord-bot-setup.md	cfc17ee5abfa7ceb3f0ab1f7f0656a08c21a05cb811a993f0ee0df01ac62d8c2
@@ -13,7 +13,7 @@ MATRIX-BOT-SETUP.md	matrix-bot-setup.md	3e54d8239a7575771558b0273b8a147775ff4e0d
 GUIDED-SETUP-DEBUGGING.md	guided-setup-debugging.md	f93e46f91e98280c9879d072dad95708496ab1131497dc316c0f74c421654aa2
 CONFIGURATION-YAML.md	configuration-yaml.md	c793314dcc55447518aa18800930c691ec8f483da321178a2b1347b330c79db8
 SETTINGS.md	settings.md	434fae83011b3c24649e75075e0026b00bf3c09f80728eadd59948761fc17245
-WEBUI.md	webui.md	848f1084a35104cb252f2f88ab0572a44809a0915bf9d174d3efa6fa46850a1f
+WEBUI.md	webui.md	20dbcd870cf746e973007fc08f69954290740606e4587a2adf063d131756bbe3
 PROJECT-REFERENCE.md	project-reference.md	89328477da2db0ab4e544bbff41e912cbefda398b4c20764fbb13013887b5576
 LISTENERS.md	listeners.md	915db7388f6468b0d1e2c9c3d65829a1d1d063c755779fb165d68ad66f9179c1
 PRINTER-PROFILES.md	printer-profiles.md	b099ef0985f08992f86a7927a4a428cdb15ddd707fd11096ed701f5e53e94e5a
@@ -59,10 +59,10 @@ OUTSIDE-SPOOLMAN.md	outside-spoolman.md	45ec9b8a9699a127635cb40ffb69532c200993be
 COST.md	cost.md	e114f2139448fd1af61c07911236ebd638e1b294161f58fd6e13727a54a784a9
 CROSS-SLICER-3MF.md	cross-slicer-3mf.md	1bd4a30a7a24ef64f109fc3505dc88004fbd78be548a3e4e260efb26a09fc2a8
 REFORGE.md	reforge.md	75c20cb9436df732f5b5600d2cbdab12621e72ce8737a0e4c6f1a66330433aee
-RELEASE-2.3.6.md	release-2.3.6.md	d2614477ba7c1b77468394d7bbe2d121d5469f59c64dc6348a7140eb588b523a
+RELEASE-2.3.6.md	release-2.3.6.md	6aae207db869d045c7ae9d4c4e2688bf0eefbfd4831365342508b533505fe8d1
 upstream-issue-watch.md	upstream-issue-watch.md	3d2e5e451835e5c38cda784b33ef1477ddbcaaf45c71386ad25370e6b19acac1
-RELEASE-2.3.7.md	release-2.3.7.md	e2fca8107c3a20dcf57789f7697e31207aa565478a8473209908eaa5624f7002
+RELEASE-2.3.7.md	release-2.3.7.md	f67b1d1b4547b4413ac8fe7e65874ea9c0656df251ca018e3d677ae771d42066
 ROAST-PACKS.md	roast-packs.md	bf551da7d3e5f976e61e308d279008cfa4123c541d34bd7ce2c4fd15b2944bf9
 VISION-DETECTOR-EVALUATION.md	vision-detector-evaluation.md	3edb6e3b70588d0e612c779e1ecc92020b89cddc32244fb848ef92a3529f8372
-RELEASE-2.3.8.md	release-2.3.8.md	14a0c42ac589eb9f917ea1ad7e6f4f7bdb84f2f544c541a0a03cbd83bd5e7058
-WEBUI-API-AUDIT.md	webui-api-audit.md	1e012fbde09fc46ed493c8feb5122ea241ce2e2b93284868637f385a9fe4f819
+RELEASE-2.3.8.md	release-2.3.8.md	75042650b9989bfd7b269d28478689c7f07a2bd985926972c7cc4a3eb773dcd6
+WEBUI-API-AUDIT.md	webui-api-audit.md	561687716642a47f3e01a321c54ead7b30a020a7554fbe35d48ac37f856b2368
