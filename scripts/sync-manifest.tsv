@@ -3,8 +3,8 @@
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
 README.md	guide.md	8f25c2ed3489570f7ea46118b33018c2dc042da18b6db8fa83285d045417e2fb
-STANDALONE.md	standalone.md	ca6048092afbf86653ca1bd4a8f7176eeda495cd487f5edb4599fb15a96f5579
-DOCKER.md	docker.md	cba297435091075f6937a7e7c0aeaf20fcd5914d21463c5e8e09c438a2e084bb
+STANDALONE.md	standalone.md	c340fc32d5d39f7a2e8ae52db4005884c25ef3d6fcdb4d0353804adbb094bc31
+DOCKER.md	docker.md	d444bac53cc03544073e333763ed373edd2f0ba23f3224784a010e160cc16965
 INSTALL.md	install.md	12c83c8bfd19a929ab3781983b270862c478ad2148f691e80d5c8509d4346875
 MULTI-INSTANCE.md	multi-instance.md	55134bcb6feced49250567d90770455d3bf7bf527316a8bf54228ad4a9410492
 DISCORD-BOT-SETUP.md	discord-bot-setup.md	8c8fbf6d08a7fa95f03a63765fe21a2dd035642b69948f7cd689d2a8dd9bd57e
