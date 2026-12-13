@@ -2,7 +2,7 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	8f25c2ed3489570f7ea46118b33018c2dc042da18b6db8fa83285d045417e2fb
+README.md	guide.md	5bacd9cbb808460627b23785b49bf35a3ba0b83b6eac8dedb0f1d24a70eb6863
 STANDALONE.md	standalone.md	c340fc32d5d39f7a2e8ae52db4005884c25ef3d6fcdb4d0353804adbb094bc31
 DOCKER.md	docker.md	d444bac53cc03544073e333763ed373edd2f0ba23f3224784a010e160cc16965
 INSTALL.md	install.md	12c83c8bfd19a929ab3781983b270862c478ad2148f691e80d5c8509d4346875
@@ -55,7 +55,7 @@ HOME-ASSISTANT-OS.md	home-assistant-os.md	8c0dfd770e7310e081586736eb1671b8bb3c33
 FIRMWARE-FEED.md	firmware-feed.md	e1356829cda5581a30f72584301bbc2fdfc11cbc91ccf63e1c68b9f077222f45
 FORGEX.md	forgex.md	a6f4cfe0e36378da6dd19672a283db6c6e3bae94af26c23753d988042a2124e8
 OPENCREATOR.md	opencreator.md	0a9b1e927e66a4cd2f097104b9df09ba90b9babc5854faf394e613b14d8c5ec7
-OUTSIDE-SPOOLMAN.md	outside-spoolman.md	45ec9b8a9699a127635cb40ffb69532c200993befa483c086c67ea2a4a809306
+OUTSIDE-SPOOLMAN.md	outside-spoolman.md	168cec6e60e4c00a8a38c824610e73bd61cac15f99664e0ea467d71a8c69a18d
 COST.md	cost.md	e114f2139448fd1af61c07911236ebd638e1b294161f58fd6e13727a54a784a9
 CROSS-SLICER-3MF.md	cross-slicer-3mf.md	1bd4a30a7a24ef64f109fc3505dc88004fbd78be548a3e4e260efb26a09fc2a8
 REFORGE.md	reforge.md	75c20cb9436df732f5b5600d2cbdab12621e72ce8737a0e4c6f1a66330433aee
