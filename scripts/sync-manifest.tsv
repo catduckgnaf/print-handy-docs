@@ -2,7 +2,7 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	1fe49364cb7f711f61b9514e5e64c5155b76b6ed031a43513af30a98c8284abb
+README.md	guide.md	133faa38967ef40dfa87b515306b387997d61318d777b998d9f239b6843c21b0
 STANDALONE.md	standalone.md	c340fc32d5d39f7a2e8ae52db4005884c25ef3d6fcdb4d0353804adbb094bc31
 DOCKER.md	docker.md	7feaef63e66c432b61f188d83c126b5052fd9b435f731aedfdf443de36f2be66
 INSTALL.md	install.md	5ee1c237973a13499bc4861729b09bef929155a1121ff67832b26fb37dbad3f1
@@ -66,4 +66,4 @@ ROAST-PACKS.md	roast-packs.md	bf551da7d3e5f976e61e308d279008cfa4123c541d34bd7ce2
 VISION-DETECTOR-EVALUATION.md	vision-detector-evaluation.md	3edb6e3b70588d0e612c779e1ecc92020b89cddc32244fb848ef92a3529f8372
 RELEASE-2.3.8.md	release-2.3.8.md	9f5896946013cf6d243234824d80dafef1392ef6c005db80300a3d25dff25ee6
 WEBUI-API-AUDIT.md	webui-api-audit.md	1eb068607fd757587eb4ce4a6f424eaebf1b80fc14dd876884ae620258fb31fa
-HARDWARE-RECORD-REPAIR.md	hardware-record-repair.md	e6f9bd944e551f50be1c7a31341560c008c5f9888d249aad76beea9c38601245
+HARDWARE-RECORD-REPAIR.md	hardware-record-repair.md	87ac4c2c3eca9f10a04e6b43396db4952477d4ad13612c3d339ed3ede4660f65
