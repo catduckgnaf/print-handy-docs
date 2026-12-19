@@ -3,7 +3,7 @@
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
 README.md	guide.md	133faa38967ef40dfa87b515306b387997d61318d777b998d9f239b6843c21b0
-STANDALONE.md	standalone.md	c340fc32d5d39f7a2e8ae52db4005884c25ef3d6fcdb4d0353804adbb094bc31
+STANDALONE.md	standalone.md	c4981b8f6def51e00ebb9537089e0e368f4ac8d00f8c08d3edb39e9928cffa07
 DOCKER.md	docker.md	7feaef63e66c432b61f188d83c126b5052fd9b435f731aedfdf443de36f2be66
 INSTALL.md	install.md	5ee1c237973a13499bc4861729b09bef929155a1121ff67832b26fb37dbad3f1
 MULTI-INSTANCE.md	multi-instance.md	55134bcb6feced49250567d90770455d3bf7bf527316a8bf54228ad4a9410492
