@@ -3,7 +3,7 @@
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
 README.md	guide.md	237101d787ec1b85b0e5a3fcfd5d35be8cec5312cd24ff3abb1baace62662a92
-STANDALONE.md	standalone.md	c4981b8f6def51e00ebb9537089e0e368f4ac8d00f8c08d3edb39e9928cffa07
+STANDALONE.md	standalone.md	823a50c7caa9b0f0a279512277929f6e2a63dc0e1b2a805ee852ded70b11d65c
 DOCKER.md	docker.md	7feaef63e66c432b61f188d83c126b5052fd9b435f731aedfdf443de36f2be66
 INSTALL.md	install.md	5ee1c237973a13499bc4861729b09bef929155a1121ff67832b26fb37dbad3f1
 MULTI-INSTANCE.md	multi-instance.md	55134bcb6feced49250567d90770455d3bf7bf527316a8bf54228ad4a9410492
@@ -14,7 +14,7 @@ GUIDED-SETUP-DEBUGGING.md	guided-setup-debugging.md	ff03e65a600eb51b5f324ab2ac22
 CONFIGURATION-YAML.md	configuration-yaml.md	3cd02629767c58b3b5316ed91ee0de891a8ff9f80859b4a3c006e0548a0d6c9d
 SETTINGS.md	settings.md	f08b26f15873fbdaff7920f92afa280d3aecc8e5a130a5069c4fe54cd74ce070
 WEBUI.md	webui.md	c1f10195ffddd7a03594199f6ed631f3653d8520b3f9372611aa2263f6e49012
-PROJECT-REFERENCE.md	project-reference.md	23edc4c593a7d6f900fa7481ee941008cf302fda4e4717a86a8545ecb55b7df2
+PROJECT-REFERENCE.md	project-reference.md	459908fa438ebda4ead735c34529bd5537b83a488b8d4ec8a0c95ea527a8449b
 LISTENERS.md	listeners.md	915db7388f6468b0d1e2c9c3d65829a1d1d063c755779fb165d68ad66f9179c1
 PRINTER-PROFILES.md	printer-profiles.md	3c73d44a95163f2dc0a2ab22661e64941bb987d426071496b87e6d69f7679934
 FLASHFORGE-STOCK.md	flashforge-stock.md	98ba646a5a0006993e8a39a8cad459683e98918b1391732d9856116e9379a228
