@@ -2,9 +2,9 @@
 # upstream_file<TAB>site_file<TAB>upstream_sha256_at_last_sync
 # Source of truth: catduckgnaf/print-handy docs/ on main. Last synced from the docs/voice-and-accuracy branch (head d861df37; the docs rewrite for print-handy#1156, PR #1138) merged with main at a0e18d14, ahead of that PR landing on main; the hashes below are the upstream files at that combined tree.
 # Update the hash column only when the site copy in docs/ is re-synced from upstream.
-README.md	guide.md	237101d787ec1b85b0e5a3fcfd5d35be8cec5312cd24ff3abb1baace62662a92
+README.md	guide.md	0ccb6e01a2c76886bc51a50b819485280212e15a9a82301e985094bc4cee815d
 STANDALONE.md	standalone.md	823a50c7caa9b0f0a279512277929f6e2a63dc0e1b2a805ee852ded70b11d65c
-DOCKER.md	docker.md	7feaef63e66c432b61f188d83c126b5052fd9b435f731aedfdf443de36f2be66
+DOCKER.md	docker.md	df1dd0180fc8985038c6ce7e7a4529acf85eb07077317d5795da0b2cedee1600
 INSTALL.md	install.md	5ee1c237973a13499bc4861729b09bef929155a1121ff67832b26fb37dbad3f1
 MULTI-INSTANCE.md	multi-instance.md	55134bcb6feced49250567d90770455d3bf7bf527316a8bf54228ad4a9410492
 DISCORD-BOT-SETUP.md	discord-bot-setup.md	8c8fbf6d08a7fa95f03a63765fe21a2dd035642b69948f7cd689d2a8dd9bd57e
@@ -67,4 +67,4 @@ VISION-DETECTOR-EVALUATION.md	vision-detector-evaluation.md	3edb6e3b70588d0e612c
 RELEASE-2.3.8.md	release-2.3.8.md	9f5896946013cf6d243234824d80dafef1392ef6c005db80300a3d25dff25ee6
 WEBUI-API-AUDIT.md	webui-api-audit.md	1eb068607fd757587eb4ce4a6f424eaebf1b80fc14dd876884ae620258fb31fa
 HARDWARE-RECORD-REPAIR.md	hardware-record-repair.md	2a5164538e3dbd5465007f5fbe290664601ec90d5af35a7285c3f477aacbc7e9
-RELEASE-2.3.9.md	release-2.3.9.md	81c0e194b942395f766d41b4e1b9e2032eea20b9a759f73a8d979bda418b6cca
+RELEASE-2.3.9.md	release-2.3.9.md	36d23f0aa133fb6bc4954b3b54b653f0d530a78f994bceb5073f21fc390340cb
