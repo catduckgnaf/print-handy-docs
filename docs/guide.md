@@ -35,7 +35,7 @@ Pick your problem. Print Handy runs on your hardware with no cloud of its own (y
 
 ## Printer guides
 
-Start with [Find your printer](./printer-profiles.md#find-your-printer) to find your brand, model and firmware route, then [Printer support](./printer-support.md) for what support means and the hardware checklist. A registered model or passing tests do not prove your physical printer has been verified.
+Start with [Find your printer](./printer-profiles.md#find-your-printer) to find your brand, model and firmware route, then [Printer support](./printer-support.md) for what support means and the hardware checklist. The [capability matrix](./capability-matrix.md) says, by backend, slicing architecture and roster, what is CI-verified, physically verified or untested. A registered model or passing tests do not prove your physical printer has been verified.
 
 - [ZMod](./zmod.md) · [Forge-X](./forgex.md) · [OpenCreator](./opencreator.md) · [OpenCreator 0.0.7.6 audit](https://github.com/catduckgnaf/print-handy/blob/main/docs/OPENCREATOR-0.0.7.6-AUDIT.md) · [Reforge](./reforge.md) · [Stock Flashforge](./flashforge-stock.md) · [AD5X best practices](./device-ad5x.md)
 - [Bambu Lab](./bambu-lab.md) · [Bambu connectivity details](https://github.com/catduckgnaf/print-handy/blob/main/docs/BAMBU-CONNECTIVITY.md) · [Prusa](./prusa.md) · [Elegoo](./elegoo.md)
